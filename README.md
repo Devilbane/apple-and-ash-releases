@@ -4,8 +4,10 @@
 dungeon and grows into a living world with villages, seasons, quests, crafting and more. It can be played in
 English or German.
 
-This repository only hosts the **Windows builds** for testers. The game itself is developed in a separate,
-private repository.
+### Windows SmartScreen
+
+The builds are not code-signed, so Windows may show "Windows protected your PC". Click **More info**, then
+**Run anyway**. This only appears the first time.
 
 ## Download
 
@@ -19,11 +21,6 @@ private repository.
    installed version starts.
 
 Saved games live in `%APPDATA%\Godot\app_userdata\Escape!` and are never touched by updates.
-
-### Windows SmartScreen
-
-The builds are not code-signed, so Windows may show "Windows protected your PC". Click **More info**, then
-**Run anyway**. This only appears the first time.
 
 ## Reporting bugs
 
